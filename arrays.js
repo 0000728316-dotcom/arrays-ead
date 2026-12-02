@@ -74,3 +74,25 @@ const inventario = ["Monitor","Teclado", "Mouse Gamer", "Haedset"]
 const inventarioPosicao = inventario.findIndex (i => i ==="Mouse Gamer")
 
 console.log (inventarioPosicao)
+
+
+
+//4.1
+
+const carrinho = [49.90, 120.00, 15.50, 89.90];
+const totalCarrinho = carrinho.reduce((acumulaor,itemAtual) => {
+    return acumulaor + itemAtual;
+}, 0);
+
+console.log(`Total Carrinho: R$ ${totalCarrinho}`)
+
+
+//4.2
+
+const valores = [30,150,45,200,80,500];
+const cashback = valores
+.filter(v => v >=100)
+.map(v => v *0.05 )
+.reduce((acumulador,itemAtual) => acumulador + itemAtual,0) ;
+
+console.log(cashback)
